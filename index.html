@@ -197,14 +197,14 @@ aside{padding:20px}.step3 aside{order:-1}.choices button{font-size:14px;padding:
 @media(max-width:385px){header .btn{display:none}.people button>div{padding:11px}.people div>span .arrow,.option .arrow{display:none}.service .arrow{display:none}.promo{padding:17px}.arrows .round{width:40px;height:40px}}
 @media(max-height:475px) and (orientation:landscape){#pop{width:90vw;max-width:680px}#pop .look{width:calc(100dvh - 145px);margin:6px auto}}
 .studioView{position:relative}
-.stand{position:absolute;bottom:7%;inset-inline-end:-16px;width:50px;height:138px;perspective:550px;filter:drop-shadow(0 12px 12px #0d284960)}
-.stand:before,.stand:after{content:'';position:absolute;inset-inline:0;z-index:2;height:23px;background:linear-gradient(90deg,#233a52,#9aadbe 14%,white 32%,#366187 61%,#dcecfb 87%,#102643);border:1px solid #5a7696}
-.stand:before{top:0;border-radius:50% 50% 5px 5px}.stand:after{bottom:0;border-radius:5px 5px 50% 50%}
-.cylinder{position:absolute;inset:21px 0;transform-style:preserve-3d;animation:rotatePole 9s linear infinite}
-.cylinder span{position:absolute;left:calc(50% - 2.5px);width:5px;height:100%;transform:rotateY(calc(var(--i)*11.25deg)) translateZ(20px);backface-visibility:hidden;background:repeating-linear-gradient(#15365e 0 16px,#f6fbff 16px 32px);background-position:0 calc(var(--i)*3px);background-size:100% 96px}
-.stand .cylinder:after{content:''}
-@keyframes rotatePole{to{transform:rotateY(360deg)}}
-@media(max-width:720px){.stand{inset-inline-end:12px;bottom:8px;transform:scale(.8);transform-origin:bottom}}
+
+
+
+
+
+
+
+@media(max-width:720px){}
 /* Silver crest and navigation */
 .brand img{filter:none;width:46px;transition:transform .6s}
 .brand:hover img{transform:perspective(120px) rotateY(30deg)}
@@ -475,11 +475,11 @@ header .lang{border-inline-end:1px solid #ffffff38;padding-inline-end:17px;min-h
 .passName span{font-size:13px;color:#c4e0fa;line-height:1.45}
 .chev{font:22px/1 Arial;color:#d9edff;transition:transform .25s;display:grid;place-content:center;width:30px;height:30px;padding-bottom:6px;border-radius:50%;background:#ffffff14}
 details[open] .chev{transform:rotateX(180deg)}
-.spindle{display:grid;place-items:center;gap:2px;filter:drop-shadow(3px 4px 4px #0005);transform:rotate(10deg)}
-.spindle i{width:20px;height:33px;border-radius:3px;background:linear-gradient(90deg,#031c4499,#fff6 32%,transparent 54%,#071d4888),repeating-linear-gradient(-45deg,#eefaff 0 6px,#478dd6 6px 12px);background-size:100% 100%,100% 67.882px;animation:rollBC 5s linear infinite}
-@keyframes rollBC{to{background-position:0 0,0 67.882px}}
-.spindle:before,.spindle:after{content:'';width:24px;height:7px;background:linear-gradient(90deg,#6386a4,#fff 35%,#678aaf 80%,#d4ecff);border-radius:10px 10px 2px 2px}
-.spindle:after{transform:scaleY(-1)}
+
+
+
+
+
 .itinerary .details{padding:2px 22px}
 .itinerary .detail{padding-block:16px}
 .itinerary .bill{padding:18px 22px;background:#f7fbff;border-color:#bed3e9}
@@ -503,7 +503,7 @@ details[open] .chev{transform:rotateX(180deg)}
 #book h2{margin:9px 0 23px}
 }
 @media(max-width:420px){.itinerary summary{padding:13px;gap:9px}.passName span{font-size:12px}.passName strong{font-size:19px}.quick{font-size:12px}.chev{width:25px;height:25px}}
-@media(prefers-reduced-motion:reduce){.regal,.spindle i,.visitGrid .itinerary{animation:none}}
+@media(prefers-reduced-motion:reduce){.regal,.visitGrid .itinerary{animation:none}}
 header nav a.phoneBook{display:none}@media(max-width:360px){header nav.open a.phoneBook{display:block;color:#c6e3ff}}
 
 /* Header wordmark: match the crown to both lines of lettering. */
@@ -548,6 +548,218 @@ header:not(.solid):not(:has(nav.open)) nav a:after{background:#2a6098}
 #top .hero h1{line-height:1.02}
 @media(max-width:720px){#top #scene>*{border-width:3px}#top .controls{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){.track{visibility:hidden!important}header{transition:none}}
+
+/* Salon menu and booking */
+#app{--edge:max(6vw,(100vw - 1340px)/2);--ink:#092445;--sky:#eaf4ff;--rule:#d4e3f2}
+#app section{padding:clamp(60px,6vw,98px) var(--edge);color:var(--ink)}
+#app section h2,#visit h2{font-size:clamp(39px,4.5vw,72px);margin:10px 0 0;letter-spacing:-.045em}
+#app section .head{gap:20px;margin-bottom:32px;align-items:end}
+#app section .head small,.storyCopy>small,#book>small,.footerTop small{display:flex;align-items:center;gap:10px;color:#386187;font-weight:600;font-size:11px;letter-spacing:.16em}
+#app section .head small:before,.storyCopy>small:before,#book>small:before,.footerTop small:before{content:'✦';font-size:16px;line-height:1}
+#app section .round{border-radius:13px;border-color:#abc4de;color:#183d63;background:#ffffff88}
+#app section .round:hover{background:#163c65;color:white}
+#app #offer{background:linear-gradient(110deg,#061b35,#123960);color:white;display:flex;padding:22px var(--edge);gap:3vw}
+#offer #offerSlides,#offer>.arrows{position:static;background:none;height:auto;padding:0}
+#app #offer .round{background:#ffffff0d;color:white;border-color:#ffffff50}
+#app #offer .round:hover{background:#ffffff33}
+.dealRow,.dealPrice,.planEnd,.footerTop,.valuesBC,.artistBC button,.cutBC>span:last-child,#choiceBC>div,.valuesBC span,.mosaicBC button>span:last-child{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.dealRow{display:grid;grid-template-columns:clamp(100px,11vw,170px) 1fr auto;gap:3vw}
+.toolCase{background:radial-gradient(ellipse,#fff,#cae6ff);border-radius:20px;padding:4% 8%;perspective:600px;box-shadow:inset 0 -4px 0 #6c97bd}
+.toolCase svg{width:100%;animation:toolTurn 4s ease-in-out infinite alternate}
+@keyframes toolTurn{from{transform:rotateY(-17deg) rotateZ(-6deg)}to{transform:rotateY(16deg) rotateZ(4deg)}}
+.dealRow small,.footerTop small{color:#abd9ff}
+.dealRow h3{margin:6px 0;font-size:clamp(25px,2.3vw,38px)}
+.dealRow span{font-size:14px;line-height:1.5;color:#c9ddf2}
+.dealPrice,.planEnd{white-space:nowrap;gap:22px}
+.dealPrice b,.planEnd b{display:block;font-size:21px;color:white}
+.dealPrice .btn,#visit .footerTop .btn{background:#ecf7ff;color:#082444}
+.railBC{display:grid;gap:clamp(14px,1.6vw,26px);align-items:stretch}
+#svcRail{grid-template-columns:repeat(5,minmax(0,1fr))}
+#packRail{grid-template-columns:repeat(3,minmax(0,1fr))}
+#styRail{grid-template-columns:repeat(4,minmax(0,1fr))}
+.depthBC{transition:transform .22s ease-out,box-shadow .3s,border-color .3s}
+.cutBC,.planBC,.artistBC{display:flex;flex-direction:column;text-align:start;min-width:0;background:white;color:var(--ink);border:1px solid var(--rule);border-radius:21px;overflow:hidden;box-shadow:0 8px 20px #06264308}
+.cutBC{padding:8px 8px 16px;gap:12px}
+.cutBC strong{font-size:clamp(16px,1.32vw,22px);padding-inline:7px;line-height:1.3}
+.cutBC>span:last-child{margin-top:auto;font-size:14px;color:#516c87;padding-inline:7px;gap:4px;flex-wrap:wrap}
+.cutBC b{color:#113c65}
+.cutBC[aria-pressed=true],.planBC.currentBC,.artistBC.currentBC{border-color:#296299;box-shadow:0 0 0 1px #296299,0 12px 24px #1942681a}
+.cutBC[aria-pressed=true]{background:#eff7ff}
+#choiceBC{margin-top:24px;border-radius:18px;background:#eaf4ff;padding:22px 28px}
+#choiceBC h3{font-size:26px}
+#choiceBC p,.artistBC p{font-size:15px;line-height:1.55;margin:5px 0 0;color:#3f607d}
+#choiceBC .btn{flex:none}
+#packages{background:linear-gradient(150deg,#e0efff,#f4f9ff)}
+.planPic,.artistBC>div{position:relative;overflow:hidden}
+.planPic{aspect-ratio:2.16}
+.planPic .look{position:absolute;top:-42%;border-radius:0}
+.planPic>span:last-child,.artistBC>div>span:last-child{position:absolute;inset-inline-start:16px;bottom:14px;background:#061d39e8;border:1px solid #ffffff50;padding:8px 13px;border-radius:30px;color:white;font-size:13px}
+.planBody{padding:clamp(17px,2vw,32px);display:flex;flex-direction:column;flex:1}
+.planBody h3,.artistBC h3{font-size:clamp(26px,2.3vw,37px);margin:9px 0}
+.planBody ul{margin:6px 0 22px;padding:0;list-style:none;color:#335676;line-height:1.9;font-size:15px}
+.planEnd{margin-top:auto;border-top:1px solid var(--rule);padding-top:18px;gap:10px}
+.planEnd b{color:var(--ink)}
+.planEnd del{font-size:13px;color:#51667c}
+#packages .planEnd .btn{background:#0b2b4f;color:white;padding:13px 19px;gap:12px}
+#team{background:#fff}
+.artistBC{padding:10px 10px 0}
+#team .artistBC .photo{margin:0;border-radius:14px;width:100%;aspect-ratio:1;display:block}
+.artistBC h3,.artistBC p,.artistBC button{margin-inline:10px}
+.artistBC h3{margin-top:18px;margin-bottom:0}
+.artistBC p{margin-bottom:19px}
+.artistBC button{margin-top:auto;padding:17px 0;border-top:1px solid var(--rule);color:#16538a;font-size:15px;font-weight:600;text-align:start}
+.artistBC button:hover{color:#06182e}
+#app #book{background:radial-gradient(ellipse at top right,#264f7c,#081f3e 77%);color:white}
+#app #book>small,#book h2 i,#visit h2 i{color:#b9dcff}
+#book .bookInfo{color:#d0e6ff;font-size:15px;margin:14px 0 28px}
+#book #stage{padding:clamp(20px,3vw,44px);border-radius:28px;background:#fff;color:var(--ink);box-shadow:0 22px 45px #0411264d}
+#book .steps{background:#edf5fd;padding:6px}
+#book .option,#book .packageRow{background:white;border:1px solid #ccdded;transition:transform .26s,border-color .25s}
+#book :is(.option,.packageRow):is(:hover,[aria-pressed=true]){background:#eff7ff;border-color:#6193c0}
+#book .calendar .dates button[aria-pressed=true],#book .period button[aria-pressed=true]{background:#0b3460;color:white;box-shadow:0 4px 0 #86b9eb}
+#book .itinerary{border-radius:18px}
+#app #about{background:#f1f7fc;grid-template-columns:42% 1fr;gap:8%}
+
+.storyCopy p{font-size:clamp(15px,1.17vw,19px);line-height:1.75;color:#354f6b}
+.valuesBC{justify-content:start;gap:18px;flex-wrap:wrap;margin:22px 0 30px}
+.valuesBC span{gap:7px;font-size:14px;font-weight:600}
+.valuesBC svg,.mosaicBC svg{width:20px;height:20px}
+#app #gallery{background:#fff}
+.mosaicBC{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,26px)}
+.mosaicBC button{position:relative;border-radius:20px;overflow:hidden;text-align:start}
+.mosaicBC .look{border-radius:0}
+.mosaicBC button>span:last-child{position:absolute;inset:auto 0 0;background:linear-gradient(transparent,#03152deb);padding:22% 6% 6%;font-size:clamp(15px,1.45vw,22px);color:white}
+#app #reviews{background:#e9f4ff;display:grid;grid-template-columns:32% 1fr;gap:5%;align-items:center}
+#app #reviews .head{align-items:start;flex-direction:column;margin:0}
+.voicesBC>div{display:flex;gap:6%;align-items:center}
+#words .look{width:22%;border-radius:50%;flex:none;box-shadow:0 0 0 5px white}
+#words blockquote{font-size:clamp(21px,2vw,33px);padding:0;text-align:start;margin:0}
+#words blockquote small{line-height:1.6;margin-top:18px}
+#visit{padding:52px var(--edge) 38px;background:linear-gradient(145deg,#123960,#06182e 77%);color:white}
+.footerTop{padding-bottom:36px;border-bottom:1px solid #ffffff30;margin-bottom:42px}
+#visit .fcols{gap:30px}
+#chatbox{border-radius:22px;box-shadow:0 18px 60px #00173738}
+#chatbox:not([hidden]){animation:openChatBC .32s ease-out;transform-origin:bottom right}
+@keyframes openChatBC{from{transform:perspective(800px) rotateX(12deg) translateY(16px);opacity:0}}
+@keyframes arrivalBC{from{opacity:.4;transform:perspective(800px) translateY(8px) rotateX(-5deg)}}
+.revealBC,#book .panel{animation:arrivalBC .42s ease-out}
+section:not(.inViewBC) :is(.blade,.illustration){animation-play-state:paused}
+@media(hover:hover) and (pointer:fine){
+.depthBC:hover{box-shadow:0 16px 36px #143c6028}
+#book .option:hover,#book .packageRow:hover{transform:perspective(850px) translateZ(5px) rotateX(2deg)}
+}
+@media(min-width:1001px){#packages .head .arrows,#team .head .arrows{display:none}}
+@media(max-width:1000px){
+#app{--edge:5vw}
+#app .railBC{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 16px;gap:15px}
+.railBC>*{scroll-snap-align:center;flex:0 0 36%}
+#packRail>*{flex-basis:46%}
+#choiceBC{margin-top:4px}
+#app #offer{gap:15px}
+.dealRow{grid-template-columns:1fr auto;gap:15px}
+.toolCase{display:none}
+#app #about{gap:6%}
+#app #reviews{grid-template-columns:34% 1fr}
+#words .look{display:none}
+}
+@media(max-width:720px){
+#app section{padding-block:45px}
+#app section h2,#visit h2,#app #about h2{font-size:clamp(32px,8.2vw,46px);line-height:1.1}
+#app section .head{display:grid;grid-template-columns:1fr auto;gap:10px;margin-bottom:18px}
+#app section .head small,.storyCopy>small,#book>small,.footerTop small{font-size:10px;letter-spacing:.11em}
+#app #offer{display:block;padding-block:20px}
+#app #offer>.arrows{position:absolute;top:15px;inset-inline-end:var(--edge);height:auto}
+.dealRow{display:block}
+.dealRow small{display:block;padding-inline-end:92px;line-height:1.5;min-height:26px}
+.dealRow h3{margin:12px 0 4px}
+.dealPrice{margin-top:13px;border-top:1px solid #ffffff2e;padding-top:13px}
+.dealPrice b{font-size:19px;display:inline;margin-inline-start:8px}
+.dealPrice .btn{padding:11px 16px;gap:10px}
+#svcRail>*{flex-basis:max(150px,44%)}
+#packRail>*{flex-basis:88%}
+#styRail>*{flex-basis:min(76%,300px)}
+#choiceBC{padding:18px}
+#choiceBC>div,.footerTop{flex-direction:column;align-items:start}
+#choiceBC .btn{width:100%;justify-content:space-between}
+#book #stage{border-radius:18px;padding:14px}
+#book .bookInfo{margin:10px 0 18px}
+#book .visitGrid{gap:16px}
+#book .panel h3{margin-bottom:16px}
+#book .option{padding:10px}
+#book .calendar .dates{gap:3px}
+#app #about{gap:40px}
+.valuesBC{gap:12px}
+.mosaicBC{grid-template-columns:1fr 1fr}
+.mosaicBC button{border-radius:14px}
+.mosaicBC button>span:last-child{font-size:14px;gap:5px}
+.mosaicBC svg{width:16px;flex:none}
+#app #reviews{display:block}
+#app #reviews .head{align-items:end;margin-bottom:22px}
+#visit{padding:36px var(--edge) 90px}
+#visit .fcols{gap:23px 15px}
+#visit .footerTop{padding-bottom:26px;margin-bottom:30px}
+#visit .footerTop .btn{margin-top:8px}
+}
+@media(max-width:380px){
+#book #stage{padding:9px}
+#app section .arrows .round{width:34px;height:34px}
+#app section .head h2{font-size:29px}
+.dealPrice b{display:block;margin:0}
+#book .steps button{font-size:11px}
+#book .period>div{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){#app :is(section,footer,#chatbox) *,#app #chatbox{animation:none!important;transition:none!important;transform:none}}
+#book .panel,#book .visitGrid>*{min-width:0}
+@media(min-width:901px) and (max-width:1100px){#book .options{grid-template-columns:1fr}#book .visitGrid{grid-template-columns:minmax(0,1fr) 300px}#book .visitGrid.step3{display:flex}#book .period{display:block}#book .period>div{margin-top:10px}}
+@media(max-width:720px){#book .calendar .dates{grid-template-columns:repeat(7,minmax(0,1fr))}#book .calendar .dates button{min-width:0;line-height:1.3}#book .calendar .dates b{font-size:16px}.artistBC button{min-height:52px}}
+@media(max-width:360px){#book .calendar .dates button{font-size:10px}.planEnd{gap:4px}#packages .planEnd .btn{padding:12px}.planEnd b{font-size:17px}}
+
+.artistBC details{margin:0 10px 14px}
+.artistBC summary{font-size:14px;color:#1d5689;cursor:pointer;padding-block:6px}
+.artistBC details p{margin:6px 0 10px;font-size:14px}
+.artistBC details[open] p{animation:arrivalBC .28s ease-out}
+#pop .look{max-width:min(100%,max(142px,calc(94dvh - 183px)));height:auto;margin:10px auto}
+#pop .photoAction{color:#baddff;font-weight:600;padding:9px 0;font-size:14px}
+#pop .photoAction:hover{text-decoration:underline}
+@media(max-width:1000px){.railBC{align-items:start}#packRail{align-items:stretch}}
+@media(max-width:720px){#svcRail{align-items:stretch}}
+
+/* Bound calendar in the visit summary */
+.deskBC{position:relative;flex:none;width:48px;aspect-ratio:1.05;perspective:230px;border-radius:9px;background:#91bce3;box-shadow:0 2px 0 #d8efff,0 4px 0 #7695b5,0 9px 14px #02132c66;margin-block:5px}
+.leafBC{position:absolute;inset:0;border-radius:inherit;overflow:hidden;display:grid;grid-template-rows:40% 60%;justify-items:center;align-items:center;background:linear-gradient(145deg,#fff,#e2f2ff);color:#0b2a4d;backface-visibility:hidden}
+.monthBC{background:linear-gradient(120deg,#569bdf,#2863ac);width:100%;height:100%;display:grid;place-items:center;padding-top:3px;font:bold 10px/1 Arial;color:white;letter-spacing:.04em;text-transform:uppercase}
+.dayBC{font:bold 20px/1 Arial}
+.deskBC .leafBC svg{width:23px;height:18px}
+.ringsBC:before,.ringsBC:after{content:"";position:absolute;top:-5px;width:8%;height:22%;border-radius:12px;background:linear-gradient(90deg,#91a9c7,#fff,#97b3d4);box-shadow:0 1px 2px #06224799}
+.ringsBC:before{left:18%}.ringsBC:after{right:18%}
+.departingBC{transform-origin:center 7%;animation:turnLeaf .62s cubic-bezier(.3,.1,.2,1) forwards;pointer-events:none}
+@keyframes turnLeaf{0%{transform:rotateX(0);opacity:1}75%{opacity:1}100%{transform:rotateX(-98deg);opacity:0}}
+.itinerary .passName{min-width:0}
+.itinerary .passName span{overflow-wrap:anywhere}
+@media(max-width:960px){.deskBC{width:40px}.monthBC{font-size:9px}.dayBC{font-size:17px}}
+@media(max-width:420px){.deskBC{width:34px}.monthBC{font-size:8px}.dayBC{font-size:15px}.deskBC .leafBC svg{width:18px;height:14px}.itinerary .passName strong{font-size:18px}}
+[dir=rtl] .monthBC{letter-spacing:0;font-size:10px}
+/* A hinged salon album */
+#about .studioView{width:100%;display:block;position:relative;isolation:isolate;aspect-ratio:1;align-self:center;--swing:-1;--hinge:0%;}
+[dir=rtl] #about .studioView{--swing:1;--hinge:100%;}
+.albumBC{position:absolute;inset:0;perspective:1150px;background:#123759;border-radius:6%;box-shadow:0 14px 32px #16395931,0 3px 0 #728ca7;transform-style:flat}
+.frontBC,.printsBC{position:absolute;inset:0;display:block;border-radius:inherit;overflow:hidden}
+.frontBC{transform-origin:var(--hinge) 50%;transform:translateZ(3px);background:white;border:5px solid #fff;box-shadow:0 4px 16px #05162c42;transition:transform .7s cubic-bezier(.2,.68,.2,1)}
+#about .albumBC .look{border-radius:0}
+.printsBC{display:grid;align-content:center;justify-items:end;gap:3%;padding:3%}
+#about .printsBC .look{width:29%;border-radius:12%;border:2px solid white}
+.viewBC{position:absolute;inset-inline-start:6%;bottom:6%;display:flex;align-items:center;gap:9px;font-size:14px;font-weight:600;color:white;background:#071e3bed;padding:13px 18px;border:1px solid #ffffff60;border-radius:28px;box-shadow:0 4px 14px #071a314d}
+.viewBC svg{width:18px;height:18px}
+@media(prefers-reduced-motion:no-preference){
+.unfoldBC .frontBC{animation:peekBC 2.6s .38s cubic-bezier(.28,.68,.24,1)}
+@keyframes peekBC{0%,100%{transform:translateZ(3px)}40%,60%{transform:translateZ(3px) rotateY(calc(var(--swing) * -42deg))}}
+.studioView:focus-visible .frontBC{animation:none;transform:rotateY(calc(var(--swing) * -42deg))}
+}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+#about .studioView:hover .frontBC{animation:none;transform:translateZ(3px) rotateY(calc(var(--swing) * -42deg))}
+}
+@media(prefers-reduced-motion:reduce){.departingBC{display:none}}
+.albumBC .frontBC{z-index:1}.studioView .viewBC{z-index:2}.albumBC{transform-style:flat}
 </style><body><div id=app></div><dialog id=pop></dialog><script>let ar=false,s=0,b=0,d=0,time=''
 const $=id=>document.getElementById(id),t=x=>x.split('|')[+ar]||x,fee=n=>n+t(' AED| درهم'),mins=n=>n+t(' min| دقيقة')
 const menu=[['Classic haircut|قص شعر كلاسيكي',30,60],['Skin fade|تدريج الشعر',40,75],['Beard trim|تهذيب اللحية',20,35],['Hot towel shave|حلاقة بالمنشفة الساخنة',25,45],['Express facial|تنظيف سريع للبشرة',30,65],['The signature|الباقة المميزة',50,85,'Classic haircut and beard trim|قص شعر كلاسيكي وتهذيب اللحية'],['The full treatment|العناية المتكاملة',85,145,'Classic haircut, hot towel shave and facial|قص شعر كلاسيكي وحلاقة بالمنشفة الساخنة وتنظيف البشرة']]
@@ -629,9 +841,34 @@ const date=i=>new Date(Date.now()+86400000*(1+i)).toLocaleDateString(ar?'ar-AE':
 const icon=(name)=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="${({date:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2M7 3v4m10-4v4M3 10h18M8 15l3 3 5-5',barber:'M4 21v-2a8 6 0 0 1 16 0v2M12 3a4 4 0 1 0 .01 0',cut:'M8 9l13 11M8 15L21 4M5 4a3 3 0 1 0 .01 0M5 14a3 3 0 1 0 .01 0',zoom:'M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6',lang:'M12 2a10 10 0 1 0 .01 0M2 12h20M12 2q-9 10 0 20 9-10 0-20',edit:'M4 16L17 3l4 4L8 20l-5 1zM14 6l4 4',pin:'M12 22Q4 14 4 9a8 8 0 0 1 16 0Q20 14 12 22M12 6a3 3 0 1 0 .01 0'})[name]}"/></svg>`
 function offerCard(i,k){
 const [name,m,c,z]=menu[i]
-return `<article class="voucher fade"><div class=medal><div><small>${t('Save|وفّر')}</small><b>${regular[i]-c}</b><small>${t('AED|درهم')}</small></div></div>
-<div class=offerText><small>${t('Special offers|عروض خاصة')}　0${k+1} / 03</small><h3>${t(name)}</h3><span>${t(z)} · ${mins(m)}</span></div>
-<div class=priceTag><div><del>${fee(regular[i])}</del><strong>${fee(c)}</strong></div><button class=btn onclick="go(${i},b)">${t('Use offer|اختر العرض')}</button></div></article>`
+return `<article class="dealRow revealBC"><div class=toolCase>${toolsArt}</div><div><small>${t('Special offer|عرض خاص')}　0${k+1} / 03</small><h3>${t(name)}</h3><span>${t(z)} · ${mins(m)}</span></div><div class=dealPrice><span><del>${fee(regular[i])}</del><b>${fee(c)}</b></span><button class=btn onclick="go(${i},b)">${t('Use offer|اختر العرض')}</button></div></article>`
+}
+const rail=(id)=>$(id+'Rail')
+function slideTo(id,i){
+ const row=rail(id),items=[...row.children],el=items[i]
+ items.forEach((x,j)=>x.classList.toggle('currentBC',j===i))
+ if(row.scrollWidth>row.clientWidth+2){
+ const delta=el.getBoundingClientRect().left-row.getBoundingClientRect().left-(row.clientWidth-el.clientWidth)/2
+ row.scrollBy({left:delta,behavior:motionOff.matches?'instant':'smooth'})
+ }
+}
+function cardStrip(id,items,make){return `<div class=railBC id="${id}Rail">${items.map(make).join('')}</div>`}
+function packageCard(i,k){
+ const [name,m,c]=menu[i]
+ return `<article class="planBC depthBC"><div class=planPic>${look(pics[i])}<span>${t('Save |وفّر ')}${fee(regular[i]-c)}</span></div><div class=planBody><small>${mins(m)}</small><h3>${t(name)}</h3><ul>${included[i].map(j=>`<li>✓　${t(menu[j][0])}</li>`).join('')}</ul><div class=planEnd><span><del>${fee(regular[i])}</del><b>${fee(c)}</b></span><button class=btn onclick="go(${i},b)">${t('Choose|اختيار')}</button></div></div></article>`
+}
+const more=['Soft layers and natural curls. Ahmed builds shape without taking off more length than you want.|طبقات خفيفة وخصلات طبيعية مع الحفاظ على الطول الذي تفضله.','Omar blends skin fades into textured tops and finishes with clean, precise edges.|يدمج عمر التدرج مع خصلات الشعر العلوية ويضبط الحواف بدقة.','For a classic side part or a traditional hot towel shave, choose Khalid.|اختر خالد للفرق الجانبي الكلاسيكي أو الحلاقة التقليدية بالمنشفة الساخنة.','Youssef shapes fuller beards and defines the neckline while keeping the finish natural.|ينسّق يوسف اللحى الكثيفة ويحدد خط الرقبة مع الحفاظ على مظهر طبيعي.']
+function stylist([name,special,years],i){
+ return `<article class="artistBC depthBC"><div>${photo(i)}<span>${years} ${t('years|سنوات')}</span></div><h3>${t(name)}</h3><p>${t(special)}</p><details><summary>${t("View profile|نبذة عن الحلاق")}</summary><p>${t(more[i])}</p></details><button onclick="go(s,${i})">${t('Book with |احجز مع ')}${t(name)} ${arrow()}</button></article>`
+}
+
+let previousLeaf=''
+function visitLeaf(){
+ const showDate=step>=2||!!time
+ const face=showDate?`<span class=monthBC>${slotDate(d,{month:'short'})}</span><span class=dayBC>${slotDate(d,{day:'numeric'})}</span>`:`<span class=monthBC></span><svg viewBox="0 0 32 23" fill="currentColor"><path d="M2 5l8 6L16 1l6 10 8-6-4 13H6zM6 20h20v2H6z"/></svg>`
+ const leaf=previousLeaf&&previousLeaf!==face?`<span class="leafBC departingBC">${previousLeaf}</span>`:''
+ previousLeaf=face
+ return `<span class="deskBC" aria-hidden=true><span class=leafBC>${face}</span>${leaf}<span class=ringsBC></span></span>`
 }
 function visit(){
 const values=[s<0?'':t(menu[s][0]),b<0?'':t(team[b][0]),time?date(d)+'<br><bdi>'+time+' – '+endAt()+'</bdi>':'']
@@ -640,31 +877,42 @@ const names=[offers.includes(s)?'Offer|العرض':s>=5?'Package|الباقة':'
 const compact=matchMedia('(max-width:900px)').matches&&step!==3
 const title=t('Visit details|تفاصيل الزيارة')
 const line=[s>=0?t(menu[s][0]):'',b>=0?t(team[b][0]):'',time].filter(Boolean).join(' · ')
-return `<aside class=itinerary aria-label="${title}"><details ${compact?'':'open'}><summary><span class=spindle aria-hidden=true><i></i></span><span class=passName><strong>${title}</strong><span>${compact&&line?line:t('Sharjah · UAE time|الشارقة · توقيت الإمارات')}</span></span>${compact&&s>=0?`<b class=quick>${cash(s)}</b>`:''}<span class=chev>⌄</span></summary>
+return `<aside class=itinerary aria-label="${title}"><details ${compact?'':'open'}><summary>${visitLeaf()}<span class=passName><strong>${title}</strong><span>${compact&&line?line:t('Sharjah · UAE time|الشارقة · توقيت الإمارات')}</span></span>${compact&&s>=0?`<b class=quick>${cash(s)}</b>`:''}<span class=chev>⌄</span></summary>
 <div class=details>${values.map((v,i)=>`<button class="detail ${v?'filled':''}" onclick="move(${i})" ${i!==step&&!v?'disabled':''}>${i===1&&b>=0?photo(b):i===0&&s>=0?look(pics[s]):`<span class=mini>${icon(['cut','barber','date'][i])}</span>`}<span><small>${t(names[i])}</small><b>${v||t(['Select a service|اختر الخدمة','Choose a barber|اختر الحلاق','Choose a time|اختر الوقت'][i])}</b></span>${v?'<span class=pencil>'+icon('edit')+'<span>'+t('Edit|تعديل')+'</span></span>':''}</button>`).join('')}</div>
 <div class=bill>${s>=0?`<div>${t('Duration|المدة')}<b>${mins(menu[s][1])}</b></div>`:''}${s>=5?`<div>${t('Regular price|السعر العادي')}<del>${fee(regular[s])}</del></div><div class=saved>${t('You save|التوفير')}<b>${fee(regular[s]-menu[s][2])}</b></div>`:''}<div class=grand>${t('Total|الإجمالي')}<strong>${s>=0?cash(s):'—'}</strong></div><span>${t('Pay at the salon|الدفع في الصالون')}</span></div></details></aside>`
 }
 const sequence=[5,0,1,2,3,4]
 let selected=5
 function gallery(){
-return `<section id=gallery><div class=head><div><small>06 / ${t('Gallery|المعرض')}</small><h2>${t('Inside <i>Blue Crown</i>|داخل <i>بلو كراون</i>')}</h2></div>${arrows('advance','Gallery|المعرض')}</div><div class=folio><button id=cover onclick="zoom(selected)"></button><div class=curate><div id=legend aria-live=polite></div><div class=thumbs>${sequence.map(i=>`<button aria-label="${label(i)}" onclick="pickPhoto(${i})">${look(i)}</button>`).join('')}</div></div></div></section>`
+return `<section id=gallery><div class=head><div><small>${t('Lookbook|معرض الصور')}</small><h2>${t('Inside <i>Blue Crown</i>|داخل <i>بلو كراون</i>')}</h2></div>${arrows('advance','Gallery|المعرض')}</div><div class=mosaicBC>${sequence.map(i=>`<button class=depthBC onclick="pickPhoto(${i});zoom(${i})" aria-label="${t('Enlarge|تكبير')} · ${label(i)}">${look(i)}<span>${label(i)} ${icon('zoom')}</span></button>`).join('')}</div></section>`
 }
-function pickPhoto(i){
-selected=i
-$('cover').innerHTML=`<span class=develop>${look(i)}</span><span class=expand>${icon('zoom')} ${t('Enlarge|تكبير')}</span>`
-$('cover').setAttribute('aria-label',t('Enlarge|تكبير')+' · '+label(i))
-$('legend').innerHTML=`<small>0${sequence.indexOf(i)+1} / 06</small><h3>${label(i)}</h3><p>${i===5?t('A look at the chairs, mirrors and natural light in our Sharjah studio.|نظرة على كراسي الصالون والمرايا والضوء الطبيعي في الشارقة.'):t(descriptions[i])}</p>${i===5?`<a class=link href="#visit">${t('Visit us|زورونا')} ↓</a>`:`<button class=link onclick="go(${i},b)">${t('Choose service|اختر الخدمة')} · ${cash(i)} ↗</button>`}`
-document.querySelectorAll('.thumbs button').forEach((x,k)=>x.setAttribute('aria-pressed',sequence[k]===i))
-}
-function advance(n){pickPhoto(sequence[(sequence.indexOf(selected)+n+6)%6])}
+function pickPhoto(i){selected=i}
+function advance(n){pickPhoto(sequence[(sequence.indexOf(selected)+n+6)%6]);zoom(selected)}
 function attachMotion(){
-swipe($('cover'),advance)
-const el=$('cover')
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
-el.onpointermove=e=>{if(e.pointerType!=='mouse')return;const r=el.getBoundingClientRect();el.style.transform='perspective(1100px) rotateY('+((e.clientX-r.left)/r.width-.5)*9+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*9+'deg)'}
-el.onpointerleave=()=>el.style.transform=''
+ const fine=matchMedia('(hover:hover) and (pointer:fine)')
+ const enabled=()=>!motionOff.matches&&!navigator.connection?.saveData
+ document.querySelectorAll('.depthBC').forEach(el=>{
+ let raf=0
+ el.onpointermove=e=>{
+ if(!fine.matches||!enabled()||e.pointerType!=='mouse'||raf)return
+ raf=requestAnimationFrame(()=>{raf=0;const r=el.getBoundingClientRect()
+ el.style.transform='perspective(980px) rotateY('+((e.clientX-r.left)/r.width-.5)*10+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*9+'deg) translateZ(7px)'})
+ }
+ el.onpointerleave=el.onpointercancel=()=>{cancelAnimationFrame(raf);raf=0;el.style.transform=''}
+ })
+ attachMotion.previous?.disconnect();const watch=attachMotion.previous=new IntersectionObserver(list=>list.forEach(({target,isIntersecting})=>{
+ target.classList.toggle('inViewBC',isIntersecting)
+ if(target.id==='about'&&isIntersecting&&enabled()&&!target.dataset.seen)target.querySelector('.studioView').classList.add('unfoldBC')
+ if(!isIntersecting||!enabled()||target.dataset.seen)return
+ target.dataset.seen='1'
+ const wide=fine.matches&&innerWidth>800
+ target.querySelectorAll('.depthBC,.studioView,.storyCopy,.footerTop,.steps,.voicesBC,.toolCase').forEach((el,i)=>{
+ el.animate([{opacity:.25,transform:wide?'perspective(950px) translateY(26px) rotateX(-9deg)':'translateY(12px)'},{opacity:1,transform:'none'}],{duration:wide?620:340,delay:wide?i*65:0,easing:'cubic-bezier(.19,.77,.29,1)',fill:'backwards'})
+ })
+ }),{threshold:.045})
+ document.querySelectorAll('section,footer').forEach(el=>watch.observe(el))
 }
-}
+
 const included={5:[0,2],6:[0,3,4],7:[0,2],8:[1,2],9:[3,4],10:[0,4]}
 function comparison(ids){
 return `<div class=compare>${ids.map(i=>`<button class=packageRow onclick="choose(${i})" aria-pressed="${s===i}">${look(pics[i])}<span class=includes><strong>${t(menu[i][0])}</strong><span>${mins(menu[i][1])} · ${t('Save |وفّر ')}${fee(regular[i]-menu[i][2])}</span>${included[i].map(j=>`<span>✓　${t(menu[j][0])}</span>`).join('')}${i===7?'<em>'+t('New guests only|للزبائن الجدد فقط')+'</em>':''}</span><span class=packagePrice><del>${fee(regular[i])}</del><b>${cash(i)}</b><span>${t('Select|اختر')} ${arrow()}</span></span></button>`).join('')}</div>`
@@ -683,37 +931,58 @@ $('app').innerHTML=`
 <nav id=nav onclick="toggleNav(false)">${Object.entries({offer:'Offers|العروض',...nav}).map(([id,x])=>`<a href="#${id}">${t(x)}</a>`).join('')}<a class=phoneBook href="#book">${t("Book a visit|احجز موعداً")}</a></nav>
 <div class=line><button class=lang onclick="ar=!ar;draw()">${icon('lang')} ${ar?'EN':'العربية'}</button><a href="#book" class=btn onclick="toggleNav(false)">${icon('date')} ${t('Book a visit|احجز موعداً')}</a><button id=hamb class=menu aria-controls=nav aria-expanded=false aria-label="${t('Menu|القائمة')}" onclick="toggleNav(!$('nav').classList.contains('open'))">☰</button></div></header>`+hero()+`
 <section id=offer aria-label="${t('Special offers|عروض خاصة')}"><div id=offerSlides aria-live=polite></div>${arrows('promote','Offers|العروض')}</section>
-<section id=services><div class=head><div><small>01 / ${t('Grooming menu|قائمة العناية')}</small><h2>${t('Our <i>services</i>|خدماتنا')}</h2></div>${arrows('browse','Services|الخدمات')}</div><div class=serviceLayout><div id=featured></div><div class=list>${menu.slice(0,5).map(([x,m,n],i)=>`<button class=service onclick="feature=${i};browse(0);if(innerWidth<=720)document.getElementById('services').scrollIntoView()">${look(i)}<span><strong>${t(x)}</strong><small>${mins(m)}</small></span><b>${fee(n)}</b>${arrow()}</button>`).join('')}</div></div></section>
-<section id=packages class=light><div class=head><div><small>02 / ${t('Combined services|خدمات مجمّعة')}</small><h2>${t('Signature <i>packages</i>|باقات <i>العناية</i>')}</h2></div>${arrows('bundle','Packages|الباقات')}</div><div id=packagesSlides></div><div id=packagesDots></div></section>
-<section id=team class=dark><div class=head><div><small>03 / ${t('The team|الفريق')}</small><h2>${t('Meet your <i>barber</i>|اختر <i>حلاقك</i>')}</h2></div>${arrows('staff','Barbers|الفريق')}</div><div class=staffGrid><div id=portrait></div><div class=staffList>${team.map(([x,y],i)=>`<button onclick="staff(${i});if(innerWidth<=900)$('team').scrollIntoView()">${photo(i)}<span><strong>${t(x)}</strong>${t(y)}</span>${arrow()}</button>`).join('')}</div></div></section>
-<section id=book><small>04 / ${t('Appointment preview|معاينة الموعد')}</small><h2>${t('Plan your <i>visit</i>|خطط <i>لزيارتك</i>')}</h2><div id=stage tabindex="-1"></div></section>
-<section id=about class=light><div class=studioView>${look(5)}<div class=stand aria-hidden=true><div class=cylinder>${Array.from({length:32},(_,i)=>`<span style="--i:${i}"></span>`).join("")}</div></div></div><div><small>05 / ${t('About Blue Crown|عن بلو كراون')}</small><h2>${t('A cut that works <i>at home.</i>|قصّة يسهل تصفيفها <i>في المنزل.</i>')}</h2><p>${t('At our Sharjah salon, the first few minutes are for you. Show us a photo, tell us where your hair tends to stick up, or point out what you’d like to keep. We’ll agree on the length and shape before the first cut.|في صالوننا بالشارقة، نبدأ بالاستماع إليك. أرنا صورة أو أخبرنا عن خصلات الشعر التي يصعب عليك تصفيفها والجزء الذي تود الحفاظ عليه. نتفق على الطول والشكل قبل أن نبدأ القص.')}</p><p>${t('Before you leave, we’ll show you the back and sides and walk you through the finish. If you spend two minutes on your hair in the morning, we’ll keep the routine that simple.|قبل أن تغادر، نريك الجانبين والخلف ونشرح لك خطوات التصفيف. إذا كنت تخصص دقيقتين فقط لشعرك صباحاً، نختار لك طريقة تناسب وقتك.')}</p><a class=link href="#team">${t('Find your barber|اختر حلاقك')} ↑</a></div></section>
+<section id=services><div class=head><div><small>${t('Grooming menu|قائمة العناية')}</small><h2>${t('Our <i>services</i>|خدماتنا')}</h2></div>${arrows('browse','Services|الخدمات')}</div>${cardStrip('svc',menu.slice(0,5),([x,m,n],i)=>`<button class="cutBC depthBC" onclick="feature=${i};browse(0)">${look(i)}<strong>${t(x)}</strong><span>${mins(m)}<b>${fee(n)}</b></span></button>`)}<div id=choiceBC aria-live=polite></div></section>
+<section id=packages><div class=head><div><small>${t('Combined services|خدمات مجمّعة')}</small><h2>${t('Signature <i>packages</i>|باقات <i>العناية</i>')}</h2></div>${arrows('bundle','Packages|الباقات')}</div>${cardStrip('pack',packs,packageCard)}</section>
+<section id=team><div class=head><div><small>${t('The team|الفريق')}</small><h2>${t('Meet your <i>barber</i>|اختر <i>حلاقك</i>')}</h2></div>${arrows('staff','Barbers|الفريق')}</div>${cardStrip('sty',team,stylist)}</section>
+
+<section id=book><small>${t('Appointment preview|معاينة الموعد')}</small><h2>${t('Plan your <i>visit</i>|خطط <i>لزيارتك</i>')}</h2><p class=bookInfo>${t("Sharjah, UAE · Pay at the salon|الشارقة، الإمارات · الدفع في الصالون")}</p><div id=stage tabindex="-1"></div></section>
+<section id=about class=light><button class=studioView aria-label="${t('Open salon gallery|افتح معرض الصالون')}" onclick="pickPhoto(5);zoom(5)"><span class=albumBC aria-hidden=true><span class=printsBC>${look(1)}${look(3)}</span><span class=frontBC>${look(5)}</span></span><span class=viewBC>${icon('zoom')} ${t('View gallery|عرض الصور')}</span></button><div class=storyCopy><small>${t('About Blue Crown|عن بلو كراون')}</small><h2>${t('A cut that works <i>at home.</i>|قصّة يسهل تصفيفها <i>في المنزل.</i>')}</h2><p>${t('At our Sharjah salon, the first few minutes are for you. Show us a photo, tell us where your hair tends to stick up, or point out what you’d like to keep. We’ll agree on the length and shape before the first cut.|في صالوننا بالشارقة، نبدأ بالاستماع إليك. أرنا صورة أو أخبرنا عن خصلات الشعر التي يصعب عليك تصفيفها والجزء الذي تود الحفاظ عليه. نتفق على الطول والشكل قبل أن نبدأ القص.')}</p><p>${t('Before you leave, we’ll show you the back and sides and walk you through the finish. If you spend two minutes on your hair in the morning, we’ll keep the routine that simple.|قبل أن تغادر، نريك الجانبين والخلف ونشرح لك خطوات التصفيف. إذا كنت تخصص دقيقتين فقط لشعرك صباحاً، نختار لك طريقة تناسب وقتك.')}</p><div class=valuesBC><span>${icon("cut")} ${t("Personal consultation|استشارة شخصية")}</span><span>${icon("barber")} ${t("Styling advice|نصائح التصفيف")}</span></div><a class=link href="#team">${t('Find your barber|اختر حلاقك')} ↑</a></div></section>
 ${gallery()}
-<section id=reviews class=light><div class=head><div><small>07 / ${t('Sample testimonials|آراء تجريبية')}</small><h2>${t('In their <i>words</i>|بكلمات <i>الزبائن</i>')}</h2></div>${arrows('quote','Testimonials|الآراء')}</div><div id=words aria-live=polite></div></section>
+<section id=reviews class=light><div class=head><div><small>${t('Sample testimonials|آراء تجريبية')}</small><h2>${t('In their <i>words</i>|بكلمات <i>الزبائن</i>')}</h2></div>${arrows('quote','Testimonials|الآراء')}</div><div class=voicesBC id=words aria-live=polite></div></section>
 ${footer()}${chat()}`
 function hero(){return `<main id=top><div class="hero rise"><small>${t('Sharjah, UAE|الشارقة، الإمارات')}</small><h1>${t('Sharp cuts.<br><i>Easy style.</i>|قصّة متقنة.<br><i>إطلالة طبيعية.</i>')}</h1><p>${t('From a clean fade to a hot towel shave, take a little time for yourself at Blue Crown.|قصّات متقنة وحلاقة ناعمة ولحظات من الراحة في صالون بلو كراون للرجال.')}</p><a href="#book" class=btn>${t('Plan your visit|خطط لزيارتك')}</a> <a class=link href="#services">${t('Explore services|تصفّح الخدمات')}</a></div>
 <div class=exhibit>${showcase()}</div></main>
 `}
-pickPhoto(selected);attachMotion();refresh();turn(0);browse(0);quote(0);sync();promote(0);bundle(0);staff(0);swipe($('offerSlides'),promote);swipe($('packagesSlides'),bundle);swipe($('portrait'),staff)
-swipe($('scene'),n=>turn(n,true));swipe($('words'),quote);swipe($('featured'),browse)
-const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('rise');ob.unobserve(e.target)}}))
-document.querySelectorAll('section h2,.people button,.bundle,.promo').forEach(el=>ob.observe(el))
+refresh();turn(0);browse(0);quote(0);sync();promote(0);attachMotion()
+swipe($('offerSlides'),promote);swipe($('scene'),n=>turn(n,true));swipe($('words'),quote)
+for(const id of ["svc","pack","sty"]){
+ const row=rail(id)
+ let stop
+ row.addEventListener('scroll',()=>{clearTimeout(stop);stop=setTimeout(()=>{
+ const r=row.getBoundingClientRect(),center=r.left+r.width/2
+ let i=0,min=Infinity
+ Array.from(row.children).forEach((x,k)=>{const b=x.getBoundingClientRect(),dist=Math.abs(b.left+b.width/2-center);if(dist<min){min=dist;i=k}})
+ if(Math.abs(row.scrollLeft)<2)i=0
+ if(Math.abs(row.scrollLeft)+row.clientWidth>=row.scrollWidth-2)i=row.children.length-1
+ if(id==='svc'&&i!==feature){feature=i;browse(0,false)}
+ if(id==='pack')pi=i
+ if(id==='sty')bi=i
+ },120)})
+}
+
 }
 function sync(){document.querySelector("header").classList.toggle("solid",scrollY>12);const a=[...document.querySelectorAll('header a[href^="#"]')];let active=a.filter(el=>$(el.hash.slice(1)).getBoundingClientRect().top<=125).sort((a,b)=>$(a.hash.slice(1)).offsetTop-$(b.hash.slice(1)).offsetTop).pop();if($('book').getBoundingClientRect().top<=125&&$('book').getBoundingClientRect().bottom>125)active=document.querySelector('header .btn');if(innerHeight+scrollY>=document.documentElement.scrollHeight-3)active=a.find(el=>el.hash==='#visit');a.forEach(el=>el.classList.toggle('here',el===active))}
 addEventListener('scroll',sync,{passive:true})
 document.addEventListener('click',e=>{if(!e.target.closest('header'))toggleNav(false)})
 function swipe(el,cb){let x,y;el.ontouchstart=e=>{x=e.touches[0].clientX;y=e.touches[0].clientY};el.ontouchend=e=>{let dx=x-e.changedTouches[0].clientX;if(Math.abs(dx)>Math.max(48,Math.abs(y-e.changedTouches[0].clientY)))cb(Math.sign(dx)*(ar?-1:1))}}
-function browse(n){feature=(feature+n+5)%5;let [name,m,c]=menu[feature];$('featured').innerHTML=`<div class=fade>${look(feature)}<div class=featureText><small>0${feature+1} / 05 · ${mins(m)}</small><h3>${t(name)}</h3><p>${t(descriptions[feature])}</p><button class=btn onclick="go(feature,b)">${t('Choose|اختيار')} · ${fee(c)}</button></div></div>`;document.querySelectorAll('.service').forEach((el,i)=>el.setAttribute('aria-pressed',i===feature))}
-function quote(n){review=(review+n+quotes.length)%quotes.length;let [x,i]=quotes[review];$('words').innerHTML=`<blockquote class=fade>“${t(x)}”<small>0${review+1} / 03　·　${t(menu[i][0])}</small></blockquote>`}
+function browse(n,move=true){
+feature=(feature+n+5)%5
+const i=feature
+if(move)slideTo('svc',i)
+Array.from(rail('svc').children).forEach((el,j)=>el.setAttribute('aria-pressed',j===i))
+$('choiceBC').innerHTML=`<div class=revealBC><div><h3>${t(menu[i][0])}</h3><p>${t(descriptions[i])}</p></div><button class=btn onclick="go(${i},b)">${t('Choose|اختيار')} · ${cash(i)}</button></div>`
+}
+function quote(n){review=(review+n+quotes.length)%quotes.length;let [x,i]=quotes[review];$('words').innerHTML=`<div class=revealBC>${look(i)}<blockquote>“${t(x)}”<small>0${review+1} / 03　·　${t(menu[i][0])}</small></blockquote></div>`}
+
 function label(i){return i===5?t('The salon|الصالون'):t(menu[i][0])}
 const pop=$('pop')
 function zoom(i){
 current=(i+6)%6
-pop.innerHTML=`<div class=line><small>0${sequence.indexOf(current)+1} / 06</small><button class=round aria-label="${t('Close|إغلاق')}" onclick="pop.close()">×</button></div><div class=fade>${look(current)}</div><div class=line><strong aria-live=polite>${label(current)}</strong>${arrows('cycle','Gallery|المعرض')}</div>`
+pop.innerHTML=`<div class=line><small>0${sequence.indexOf(current)+1} / 06</small><button class=round aria-label="${t('Close|إغلاق')}" onclick="pop.close()">×</button></div><div class=fade>${look(current)}</div><div class=line><strong aria-live=polite>${label(current)}</strong>${arrows('cycle','Gallery|المعرض')}</div><button class=photoAction onclick="pop.close();document.body.style.overflow='';if(current===5)$('visit').scrollIntoView();else go(current,b)">${current===5?t("Visit us|زورونا"):t("Choose service|اختر الخدمة")+" · "+cash(current)} ↗</button>`
 if(!pop.open){pop.showModal();document.body.style.overflow='hidden'}
 pop.querySelector('button').focus({preventScroll:true})
 }
-function cycle(n){advance(n);zoom(selected)}
+function cycle(n){advance(n)}
 pop.onclose=()=>document.body.style.overflow=''
 pop.onclick=e=>{if(e.target===pop){let r=pop.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)pop.close()}}
 swipe(pop,cycle)
@@ -726,32 +995,15 @@ menu.push(['Fade & finish|تدرّج وتهذيب',60,95,'Skin fade and beard tr
 const offers=[7,9,10],packs=[5,6,8],regular=[0,0,0,0,0,95,170,85,110,110,125],pics=[0,1,2,3,4,2,3,0,1,3,4]
 let oi=0,pi=0,bi=0,page=0,category=0
 const cash=i=>fee(menu[i][2])
-const more=['Soft layers and natural curls. Ahmed builds shape without taking off more length than you want.|طبقات خفيفة وخصلات طبيعية مع الحفاظ على الطول الذي تفضله.','Omar blends skin fades into textured tops and finishes with clean, precise edges.|يدمج عمر التدرج مع خصلات الشعر العلوية ويضبط الحواف بدقة.','For a classic side part or a traditional hot towel shave, choose Khalid.|اختر خالد للفرق الجانبي الكلاسيكي أو الحلاقة التقليدية بالمنشفة الساخنة.','Youssef shapes fuller beards and defines the neckline while keeping the finish natural.|ينسّق يوسف اللحى الكثيفة ويحدد خط الرقبة مع الحفاظ على مظهر طبيعي.']
-const dots=(arr,k,fn)=>`<div class=dots>${arr.map((_,i)=>`<button aria-label="${t('Slide|الشريحة')} ${i+1}" aria-pressed="${i===k}" onclick="${fn}(${i-k})"></button>`).join('')}</div>`
-function carousel(type,n){
-const promo=type==='offer',arr=promo?offers:packs,fn=promo?'promote':'bundle',title=promo?'Offers|العروض':'Packages|الباقات'
-const k=((promo?oi:pi)+n+arr.length)%arr.length
-if(promo)oi=k;else pi=k
-let i=arr[k],[name,m,c,z]=menu[i]
-const box=$(type+'Slides')
-if(promo){box.innerHTML=offerCard(i,k);return}
-box.innerHTML=`<div class="story fade">
-<div class=visual>${promo&&k===0?toolsArt:look(pics[i])}<div class=coin><small>${t('Save|وفّر')}</small>${fee(regular[i]-c)}</div></div>
-<div class=copy><small>${t(promo?'Special offer · Preview|عرض خاص · معاينة':'Signature package|باقة مميزة')}　 0${k+1} / 03</small><h3>${t(name)}</h3><p>${t(z)}</p><div class=cost><strong>${fee(c)}</strong><del>${fee(regular[i])}</del> · ${mins(m)}</div><button class=btn onclick="go(${i},b)">${t(promo?'Use this offer|اختر العرض':'Choose package|اختر الباقة')}</button></div></div>`
-$(type+'Dots').innerHTML=dots(arr,k,fn)
-}
-function promote(n){carousel('offer',n)}function bundle(n){carousel('packages',n)}
-function staff(n){
-bi=(bi+n+team.length)%team.length
-let [name,spec,exp]=team[bi]
-$('portrait').innerHTML=`<div class="profile fade">${photo(bi)}<div><small>${exp} ${t('years of experience|سنوات خبرة')}</small><h3>${t(name)}</h3><strong>${t(spec)}</strong><p>${t(more[bi])}</p><button class=btn onclick="go(s,bi)">${t('Choose |اختر ')}${t(name)}</button></div></div>`
-document.querySelectorAll('.staffList button').forEach((x,i)=>x.setAttribute('aria-pressed',bi===i))
-}
+function promote(n){oi=(oi+n+offers.length)%offers.length;$('offerSlides').innerHTML=offerCard(offers[oi],oi)}
+function bundle(n){pi=(pi+n+packs.length)%packs.length;slideTo('pack',pi)}
+function staff(n){bi=(bi+n+team.length)%team.length;slideTo('sty',bi)}
+
 const brand=()=>`<a class=brand href="#top" dir=ltr onclick="toggleNav(false)" aria-label="Blue Crown Men's Salon"><span class=regal aria-hidden=true>${[0,1,2,3].map(j=>`<svg style="--z:${j}px" viewBox="0 0 120 66" fill="currentColor"><path fill-rule="evenodd" d="M60 2Q65 12 74 19Q67 23 64 29Q69 39 75 41Q89 34 80 27L89 20Q90 26 94 29Q84 33 93 44Q98 44 107 32L99 36L98 33Q110 26 120 24Q105 38 99 54Q84 48 64 47Q64 41 60 34Q56 41 56 47Q35 48 21 54Q15 38 0 24Q10 26 22 33L21 36L13 32Q22 44 27 44Q36 33 26 29Q30 26 31 20L40 27Q31 34 45 41Q51 39 56 29Q53 23 46 19Q55 12 60 2ZM60 12L55 19L60 25L65 19Z M22 57Q60 44 98 57L98 60Q60 49 22 60ZM20 65Q60 52 100 65Q60 59 20 65Z"/></svg>`).join('')}</span><span>Blue Crown<small>Men’s Salon</small></span></a>`
 
 function footer(){
 
-return `<footer id=visit><div class=fcols><div>${brand()}<p>${t('Men’s grooming in Sharjah, UAE.|العناية الرجالية في الشارقة، الإمارات.')}</p><a href="#book" class=link>${t('Plan your visit|خطط لزيارتك')} ↗</a></div>
+return `<footer id=visit><div class=footerTop><div><small>${t('Sharjah, UAE|الشارقة، الإمارات')}</small><h2>${t('Your chair <i>awaits.</i>|كرسيك <i>بانتظارك.</i>')}</h2></div><a class=btn href="#book">${t('Plan your visit|خطط لزيارتك')}</a></div><div class=fcols><div>${brand()}<p>${t('Men’s grooming in Sharjah, UAE.|العناية الرجالية في الشارقة، الإمارات.')}</p></div>
 <div><small>${t('Explore|استكشف')}</small>${Object.entries(nav).filter(([id])=>id!=='visit').map(([id,x])=>`<a href="#${id}">${t(x)}</a>`).join('')}</div>
 <div><small>${t('Opening hours|أوقات العمل')}</small><p>${t('Every day|يومياً')}<br>${t('10 am – 10 pm|١٠ صباحاً – ١٠ مساءً')}</p><small>${t('Sample schedule|جدول تجريبي')}</small></div>
 <div>${social()}</div></div><div class=base><span>© Blue Crown</span><span>${t('Preview · Sample staff, offers and prices|معاينة · فريق وعروض وأسعار تجريبية')}</span><a href="#top">${t('Back to top|العودة للأعلى')} ↑</a></div></footer>`
